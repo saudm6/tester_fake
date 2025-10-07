@@ -1,4 +1,4 @@
-*OLD TABLE OF CONTENT
+NEW TABLE OF CONTENT
 
 Creating Snapshots
   - Initializing a repository
